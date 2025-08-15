@@ -1,0 +1,61 @@
+{
+  "name": "2025-website-template",
+  "version": "1.0.0",
+  "description": "Professional-grade, modern web template with latest technologies and AI-optimized development",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --filter app dev",
+    "build": "pnpm --filter app build",
+    "preview": "pnpm --filter app preview",
+    "test": "pnpm --filter app test",
+    "lint": "pnpm --filter app lint",
+    "format": "pnpm --filter app format",
+    "docs:dev": "pnpm --filter docs dev",
+    "docs:build": "pnpm --filter docs build",
+    "docs:preview": "pnpm --filter docs preview",
+    "clean": "pnpm -r exec rm -rf node_modules dist .nuxt .output",
+    "install:all": "pnpm install",
+    "update:all": "pnpm -r update",
+    "check:all": "pnpm -r run lint && pnpm -r run test",
+    "build:all": "pnpm --filter app build && pnpm --filter docs build"
+  },
+  "keywords": [
+    "website-template",
+    "nuxt",
+    "vue",
+    "typescript",
+    "tailwind",
+    "2025",
+    "ai-development",
+    "performance",
+    "security",
+    "accessibility"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=10.14.0"
+  },
+  "packageManager": "pnpm@10.14.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.9.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/2025-website-template.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/2025-website-template/issues"
+  },
+  "homepage": "https://github.com/yourusername/2025-website-template#readme",
+  "funding": {
+    "type": "individual",
+    "url": "https://github.com/sponsors/yourusername"
+  }
+}
